@@ -1,0 +1,248 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #4d3b3b;
+  background: #fffaf8;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #fff;
+}
+
+.logo {
+  color: #b78383;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 20px;
+  color: #4d3b3b;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 120px 8%;
+  background: #f6e4e1;
+}
+
+.hero h1 {
+  max-width: 600px;
+  margin: 15px 0;
+  font-size: 48px;
+}
+
+.hero p {
+  max-width: 550px;
+  line-height: 1.7;
+}
+
+.etiket {
+  color: #b78383;
+  font-weight: bold;
+}
+
+.buton {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 24px;
+  color: white;
+  background: #b78383;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.bolum {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.kartlar,
+.urunler {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.kart,
+.urun {
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000012;
+}
+
+.kart {
+  width: 210px;
+}
+
+.urun {
+  width: 280px;
+  text-align: left;
+}
+
+.urun-gorsel {
+  display: block;
+  width: 100%;
+  height: 180px;
+  margin-bottom: 18px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.urun h3 {
+  margin-bottom: 10px;
+}
+
+.urun p {
+  margin-bottom: 12px;
+}
+
+.iletisim {
+  padding: 60px 8%;
+  text-align: center;
+  background: #f6e4e1;
+  line-height: 2;
+}
+
+footer {
+  padding: 20px;
+  color: white;
+  text-align: center;
+  background: #4d3b3b;
+}
+
+@media (max-width: 700px) {
+  header {
+    display: block;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+}
+.whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+  padding: 14px 20px;
+  color: white;
+  background: #25d366;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px #00000030;
+}
+
+.whatsapp:hover {
+  background: #1ebe5d;
+}
+.sepete-ekle,
+#siparis-ver {
+  margin-top: 15px;
+  padding: 11px 18px;
+  border: none;
+  color: white;
+  background: #b78383;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.sepete-ekle:hover,
+#siparis-ver:hover {
+  background: #956666;
+}
+
+.sepet {
+  padding: 50px 8%;
+  text-align: center;
+  background: #fff;
+}
+
+.sepet p {
+  margin: 12px;
+}
+
+.sepet p button {
+  margin-left: 10px;
+  border: none;
+  color: #b78383;
+  background: none;
+  cursor: pointer;
+}
+.sepet-urun {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 15px auto;
+  max-width: 600px;
+  padding: 15px;
+  background: #fffaf8;
+  border-radius: 10px;
+}
+
+.sepet-urun button {
+  padding: 5px 10px;
+  border: none;
+  color: white;
+  background: #b78383;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.sepet-urun button:hover {
+  background: #956666;
+}
+.siparis-formu {
+  max-width: 500px;
+  margin: 30px auto 0;
+  padding: 25px;
+  background: #fffaf8;
+  border-radius: 12px;
+}
+
+.siparis-formu input,
+.siparis-formu textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 13px;
+  border: 1px solid #e3caca;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.siparis-formu textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.siparis-formu input:focus,
+.siparis-formu textarea:focus {
+  outline: 2px solid #b78383;
+}

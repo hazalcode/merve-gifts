@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merve Gifts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Merve Gifts</div>
+
+  <nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#kategoriler">Kategoriler</a>
+    <a href="#urunler">Ürünler</a>
+    <a href="#sepet">Sepetim</a>
+  </nav>
+</header>
+
+<main>
+  <section id="anasayfa" class="hero">
+    <p class="etiket">Özel günlerinize özel</p>
+    <h1>Sevincinizi güzel hediyeliklerle paylaşın</h1>
+    <p>Nişan, söz, düğün, kına ve bebek mevlütleri için özel hediyelikler.</p>
+    <a class="buton" href="#urunler">Ürünleri İncele</a>
+  </section>
+
+  <section id="kategoriler" class="bolum">
+    <h2>Kategoriler</h2>
+   <div class="kartlar">
+  <button class="kart kategori-butonu tum-urunler">
+    Tüm Ürünler
+  </button>
+    <button class="kart kategori-butonu" data-kategori="nisan">
+    Nişan Hediyelikleri
+  </button>
+
+  <button class="kart kategori-butonu" data-kategori="soz">
+    Söz Hediyelikleri
+  </button>
+
+  <button class="kart kategori-butonu" data-kategori="dugun">
+    Düğün Hediyelikleri
+  </button>
+
+  <button class="kart kategori-butonu" data-kategori="kina">
+    Kına Hediyelikleri
+  </button>
+
+  <button class="kart kategori-butonu" data-kategori="bebek">
+    Bebek Mevlüt Hediyelikleri
+  </button>
+</div>
+ </section>
+
+  <section id="urunler" class="bolum">
+    <h2>Öne Çıkan Ürünler</h2>
+<div class="urunler">
+
+  <article
+    class="urun"
+    data-kategori="soz"
+    data-urun="Kişiye Özel Söz Hediyeliği"
+    data-fiyat="250">
+
+    <img
+      class="urun-gorsel"
+      src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80"
+      alt="Söz hediyeliği">
+
+    <h3>Kişiye Özel Söz Hediyeliği</h3>
+    <p>İsim ve tarih eklenebilir.</p>
+    <strong>250 TL</strong>
+    <br>
+    <button class="sepete-ekle">Sepete Ekle</button>
+  </article>
+
+
+  <article
+    class="urun"
+    data-kategori="kina"
+    data-urun="Kına Gecesi Hediyeliği"
+    data-fiyat="300">
+
+    <img
+      class="urun-gorsel"
+      src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80"
+      alt="Kına hediyeliği">
+
+    <h3>Kına Gecesi Hediyeliği</h3>
+    <p>Zarif ve özel tasarım.</p>
+    <strong>300 TL</strong>
+    <br>
+    <button class="sepete-ekle">Sepete Ekle</button>
+  </article>
+
+
+  <article
+    class="urun"
+    data-kategori="dugun"
+    data-urun="Kişiye Özel Düğün Hediyeliği"
+    data-fiyat="350">
+
+    <img
+      class="urun-gorsel"
+      src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80"
+      alt="Düğün hediyeliği">
+
+    <h3>Kişiye Özel Düğün Hediyeliği</h3>
+    <p>İsim ve tarih eklenebilir.</p>
+    <strong>350 TL</strong>
+    <br>
+    <button class="sepete-ekle">Sepete Ekle</button>
+  </article>
+
+
+  <article
+    class="urun"
+    data-kategori="bebek"
+    data-urun="Bebek Mevlüt Magneti"
+    data-fiyat="200">
+
+    <img
+      class="urun-gorsel"
+      src="https://images.unsplash.com/photo-1607453998774-d533f65dac99?auto=format&fit=crop&w=600&q=80"
+      alt="Bebek mevlüt magneti">
+
+    <h3>Bebek Mevlüt Magneti</h3>
+    <p>Toplu sipariş alınır.</p>
+    <strong>200 TL</strong>
+    <br>
+    <button class="sepete-ekle">Sepete Ekle</button>
+  </article>
+
+</div>
+</section>
+
+  <section id="sepet" class="sepet">
+  <h2>Sepetim</h2>
+
+  <div id="sepet-listesi">
+    <p>Sepetiniz boş.</p>
+  </div>
+
+  <h3>Toplam: <span id="toplam">0</span> TL</h3>
+
+  <div class="siparis-formu">
+    <h3>Sipariş Bilgileri</h3>
+
+    <input
+      type="text"
+      id="musteri-ad"
+      placeholder="Adınız ve soyadınız">
+
+    <input
+      type="tel"
+      id="musteri-telefon"
+      placeholder="Telefon numaranız">
+
+    <textarea
+      id="musteri-adres"
+      placeholder="Teslimat adresiniz"></textarea>
+
+    <textarea
+      id="musteri-not"
+      placeholder="Ürün için isim, tarih veya özel not"></textarea>
+
+    <button id="siparis-ver">WhatsApp’tan Sipariş Ver</button>
+  </div>
+</section>
+<section class="iletisim">
+    <h2>İletişim</h2>
+    <p>Telefon: 05XX XXX XX XX</p>
+    <p>E-posta: ornek@mervegifts.com</p>
+    <small>Bu bilgiler demo amaçlıdır.</small>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Merve Gifts</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/905551112233" target="_blank">
+  WhatsApp
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
